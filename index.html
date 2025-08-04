@@ -1,0 +1,1692 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="پورتفولیوی امیرحسین ناظم - توسعه دهنده فول استک و طراح UI/UX با 5 سال تجربه حرفه‌ای">
+    <meta name="keywords" content="توسعه دهنده فول استک, طراح UI/UX, React, Node.js, JavaScript, پورتفولیو">
+    <meta name="author" content="امیرحسین ناظم">
+
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://amirhossein-nazem.ir/">
+    <meta property="og:title" content="امیرحسین ناظم | توسعه‌دهنده فول‌استک و طراح UI/UX">
+    <meta property="og:description" content="پورتفولیوی حرفه‌ای امیرحسین ناظم - توسعه دهنده فول استک و طراح UI/UX">
+    <meta property="og:image" content="https://amirhossein-nazem.ir/images/social-preview.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://amirhossein-nazem.ir/">
+    <meta property="twitter:title" content="امیرحسین ناظم | توسعه‌دهنده فول‌استک و طراح UI/UX">
+    <meta property="twitter:description" content="پورتفولیوی حرفه‌ای امیرحسین ناظم - توسعه دهنده فول استک و طراح UI/UX">
+    <meta property="twitter:image" content="https://amirhossein-nazem.ir/images/social-preview.jpg">
+
+    <title>امیرحسین ناظم | توسعه‌دهنده فول‌استک و طراح UI/UX</title>
+
+    <link rel="preload" href="https://cdn.tailwindcss.com" as="script">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" as="style">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css"/>
+
+
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "Person",
+          "name": "امیرحسین ناظم",
+          "jobTitle": "توسعه‌دهنده فول‌استک و طراح UI/UX",
+          "url": "https://amirhossein-nazem.ir",
+          "sameAs": [
+            "https://github.com/amirhossein-nazem",
+            "https://linkedin.com/in/amirhossein-nazem",
+            "https://twitter.com/amirhossein_nazem"
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "کاشمر",
+            "addressCountry": "خراسان رضوی"
+          }
+        }
+    </script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            light: '#0F0F2D',
+                            dark: '#F5F5FF'
+                        },
+                        secondary: {
+                            light: '#1A1A3D',
+                            dark: '#E5E7EB'
+                        },
+                        accent: '#6C63FF',
+                        dark: {
+                            light: '#050517',
+                            dark: '#F9FAFB'
+                        },
+                        light: {
+                            light: '#F5F5FF',
+                            dark: '#1F2937'
+                        },
+                        success: '#4ADE80',
+                        info: '#60A5FA',
+                        warning: '#FBBF24',
+                        danger: '#F87171'
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'fade-in': 'fadeIn 1.5s ease-in-out',
+                        'blob': 'blob 7s infinite',
+                        'text-gradient': 'textGradient 5s ease infinite',
+                        'gradient-x': 'gradientX 8s ease infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': {transform: 'translateY(0)'},
+                            '50%': {transform: 'translateY(-20px)'},
+                        },
+                        fadeIn: {
+                            '0%': {opacity: '0'},
+                            '100%': {opacity: '1'},
+                        },
+                        blob: {
+                            '0%': {transform: 'translate(0px, 0px) scale(1)'},
+                            '33%': {transform: 'translate(30px, -50px) scale(1.1)'},
+                            '66%': {transform: 'translate(-20px, 20px) scale(0.9)'},
+                            '100%': {transform: 'translate(0px, 0px) scale(1)'},
+                        },
+                        textGradient: {
+                            '0%, 100%': {'background-position': '0% 50%'},
+                            '50%': {'background-position': '100% 50%'},
+                        },
+                        gradientX: {
+                            '0%, 100%': {'background-position': '0% 50%'},
+                            '50%': {'background-position': '100% 50%'},
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.4s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(108, 99, 255, 0.2);
+            border-color: rgba(108, 99, 255, 0.4);
+        }
+
+        .dark .glass-card {
+            background: rgba(15, 15, 45, 0.6);
+            border-color: rgba(108, 99, 255, 0.3);
+        }
+
+        .dark .glass-card:hover {
+            background: rgba(15, 15, 45, 0.8);
+        }
+
+        /* Styles optimized and minified */
+        .hero-gradient {
+            background: linear-gradient(135deg, #0F0F2D 0%, #1A1A3D 100%)
+        }
+
+        .dark .hero-gradient {
+            background: linear-gradient(135deg, #1F2937 0%, #111827 100%)
+        }
+
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.15)
+        }
+
+        .dark .glass-effect {
+            background: rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(0, 0, 0, 0.3)
+        }
+
+        .skill-card, .project-card {
+            transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1)
+        }
+
+        .skill-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(108, 99, 255, 0.2)
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(108, 99, 255, 0.3)
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #6C63FF, #8B85FF, #A9A4FF);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: text-gradient 5s ease infinite
+        }
+
+        .gradient-bg {
+            background: linear-gradient(-45deg, #6C63FF, #8B85FF, #A9A4FF, #C7C4FF);
+            background-size: 400% 400%;
+            animation: gradientX 8s ease infinite
+        }
+
+        .timeline-item:not(:last-child):after {
+            content: '';
+            position: absolute;
+            left: 7px;
+            top: 24px;
+            height: 100%;
+            width: 2px;
+            background: #6C63FF
+        }
+
+        .code-editor {
+            background: #1A1A3D;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3)
+        }
+
+        .dark .code-editor {
+            background: #1F2937
+        }
+
+        .editor-header {
+            background: #0F0F2D;
+            border-top-left-radius: 12px;
+            border-top-right-radius: 12px;
+            padding: 10px 16px;
+            display: flex;
+            align-items: center
+        }
+
+        .dark .editor-header {
+            background: #111827
+        }
+
+        .editor-dots {
+            display: flex;
+            gap: 8px
+        }
+
+        .editor-dot {
+            width: 14px;
+            height: 14px;
+            border-radius: 50%
+        }
+
+        .editor-content {
+            padding: 20px;
+            font-family: 'Courier New', monospace;
+            color: #F5F5FF;
+            overflow-x: auto
+        }
+
+        .dark .editor-content {
+            color: #E5E7EB
+        }
+
+        .code-keyword {
+            color: #6C63FF
+        }
+
+        .code-function {
+            color: #60A5FA
+        }
+
+        .code-string {
+            color: #4ADE80
+        }
+
+        .code-comment {
+            color: #64748B
+        }
+
+        .code-var {
+            color: #F472B6
+        }
+
+        .shape-blob {
+            background: #6C63FF;
+            height: 200px;
+            width: 200px;
+            border-radius: 30% 50% 20% 40%;
+            opacity: 0.1;
+            position: absolute;
+            filter: blur(40px);
+            animation: blob 10s linear infinite
+        }
+
+        .hover-scale {
+            transition: transform 0.3s ease
+        }
+
+        .hover-scale:hover {
+            transform: scale(1.05)
+        }
+
+        .social-icon {
+            transition: all 0.3s ease
+        }
+
+        .social-icon:hover {
+            transform: translateY(-5px) scale(1.1)
+        }
+
+        .active-nav {
+            color: #6C63FF;
+            font-weight: 700
+        }
+
+        .dark .active-nav {
+            color: #8B85FF
+        }
+
+        .lazy {
+            opacity: 0;
+            transition: opacity 0.3s ease
+        }
+
+        .lazy.loaded {
+            opacity: 1
+        }
+
+        .modal {
+            transition: opacity 0.3s ease, visibility 0.3s ease
+        }
+
+        .dark-toggle {
+            transition: all 0.3s ease
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .skill-card, .project-card, .hover-scale, .social-icon, .modal, .lazy, .dark-toggle {
+                transition: none !important;
+                animation: none !important
+            }
+        }
+    </style>
+</head>
+<body class="font-sans bg-light dark:bg-dark text-dark dark:text-light antialiased transition-colors duration-300">
+
+<button id="theme-toggle"
+        class="fixed bottom-6 right-6 z-50 dark-toggle bg-primary dark:bg-light text-light dark:text-primary w-12 h-12 rounded-full flex items-center justify-center shadow-xl hover:shadow-2xl transition">
+    <i class="fas fa-moon dark:hidden"></i>
+    <i class="fas fa-sun hidden dark:block"></i>
+</button>
+
+
+<nav class="fixed w-full z-50 glass-effect py-4  ">
+    <div class="container mx-auto px-6 flex justify-between items-center">
+        <div class="flex items-center space-x-3 space-x-reverse">
+            <div class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center shadow-lg hover-scale">
+                <i class="fas fa-code text-light text-xl"></i>
+            </div>
+            <span class="text-xl font-bold gradient-text">امیرحسین ناظم</span>
+        </div>
+
+        <div class="hidden lg:flex space-x-8 space-x-reverse hover:cursor-pointer  dark:text-gray-300 italic  ">
+            <a href="#home" class="nav-link transition-all font-medium " data-section="home">خانه</a>
+            <a href="#about" class="nav-link transition-all font-medium" data-section="about">درباره من</a>
+            <a href="#skills" class="nav-link transition-all font-medium" data-section="skills">مهارت‌ها</a>
+            <a href="#projects" class="nav-link transition-all font-medium" data-section="projects">پروژه‌ها</a>
+            <a href="#testimonials" class="nav-link transition-all font-medium" data-section="testimonials">نظرات</a>
+            <a href="#experience" class="nav-link transition-all font-medium" data-section="experience">سوابق</a>
+            <a href="#contact" class="nav-link transition-all font-medium" data-section="contact">تماس</a>
+        </div>
+
+        <button class="lg:hidden text-light dark:text-dark focus:outline-none hover:text-accent dark-toggle"
+                id="mobile-menu-button">
+            <i class="fas fa-bars text-2xl"></i>
+        </button>
+    </div>
+
+
+    <div
+        class="lg:hidden hidden bg-primary dark:bg-dark absolute top-full left-0 w-full shadow-xl rounded-b-2xl transition-all duration-300"
+        id="mobile-menu">
+        <div class="container mx-auto px-6 py-4">
+            <a href="#home"
+               class="block py-3 text-light dark:text-dark hover:text-accent transition hover:bg-secondary dark:hover:bg-gray-700 rounded-lg px-4 mobile-nav-link"
+               data-section="home">خانه</a>
+            <a href="#about"
+               class="block py-3 text-light dark:text-dark hover:text-accent transition hover:bg-secondary dark:hover:bg-gray-700 rounded-lg px-4 mobile-nav-link"
+               data-section="about">درباره من</a>
+            <a href="#skills"
+               class="block py-3 text-light dark:text-dark hover:text-accent transition hover:bg-secondary dark:hover:bg-gray-700 rounded-lg px-4 mobile-nav-link"
+               data-section="skills">مهارت‌ها</a>
+            <a href="#projects"
+               class="block py-3 text-light dark:text-dark hover:text-accent transition hover:bg-secondary dark:hover:bg-gray-700 rounded-lg px-4 mobile-nav-link"
+               data-section="projects">پروژه‌ها</a>
+            <a href="#testimonials"
+               class="block py-3 text-light dark:text-dark hover:text-accent transition hover:bg-secondary dark:hover:bg-gray-700 rounded-lg px-4 mobile-nav-link"
+               data-section="testimonials">نظرات</a>
+            <a href="#experience"
+               class="block py-3 text-light dark:text-dark hover:text-accent transition hover:bg-secondary dark:hover:bg-gray-700 rounded-lg px-4 mobile-nav-link"
+               data-section="experience">سوابق</a>
+            <a href="#contact"
+               class="block py-3 text-light dark:text-dark hover:text-accent transition hover:bg-secondary dark:hover:bg-gray-700 rounded-lg px-4 mobile-nav-link"
+               data-section="contact">تماس</a>
+        </div>
+    </div>
+</nav>
+
+
+<section id="home"
+         class="hero-gradient min-h-screen text-light dark:text-dark pt-32 pb-20 flex items-center relative overflow-hidden">
+    <div class="shape-blob one"></div>
+    <div class="shape-blob two"></div>
+    <div class="shape-blob three"></div>
+
+    <div class="absolute inset-0 opacity-20"
+         style="background-image: url('https://images.unsplash.com/photo-1639762681057-408e52192e55?q=80&w=2232&auto=format&fit=crop'); background-size: cover; background-position: center;"></div>
+    <div
+        class="absolute top-0 left-0 w-full h-full bg-gradient-to-t from-primary dark:from-gray-900 to-transparent opacity-95"></div>
+
+    <div class="container mx-auto px-6 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right" data-aos-duration="800">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 flex flex-col gap-4">
+                    <span class="gradient-text">امیرحسین ناظم</span>
+                    <span>
+                    توسعه‌دهنده فول‌استک
+
+                    </span>
+                </h1>
+                <p class="text-lg md:text-xl opacity-90 mb-8 text-white ">طراحی و توسعه اپلیکیشن‌های وب مدرن با بهترین
+                    کیفیت و آخرین
+                    تکنولوژی‌ها</p>
+
+                <div class="flex flex-wrap gap-4">
+                    <a href="#projects"
+                       class="gradient-bg text-light px-8 py-4 rounded-xl font-bold hover:shadow-xl transition-all shadow-lg hover-scale inline-flex items-center">
+                        مشاهده پروژه‌ها
+                        <i class="fas fa-arrow-left mr-2"></i>
+                    </a>
+                    <a href="#contact"
+                       class="border-2 border-accent text-accent dark:text-light dark:border-light px-8 py-4 rounded-xl font-bold hover:bg-accent dark:hover:bg-light hover:text-light dark:hover:text-dark transition-all shadow-lg hover:shadow-xl hover-scale inline-flex items-center">
+                        تماس با من
+                        <i class="fas fa-paper-plane mr-2"></i>
+                    </a>
+                </div>
+
+                <div class="flex space-x-6 space-x-reverse mt-8">
+                    <a href="https://github.com/amirhossein-nazem" target="_blank" rel="noopener noreferrer"
+                       class="text-light dark:text-dark hover:text-accent transition text-xl social-icon">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/amirhossein-nazem" target="_blank" rel="noopener noreferrer"
+                       class="text-light dark:text-dark hover:text-accent transition text-xl social-icon">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://twitter.com/amirhossein_nazem" target="_blank" rel="noopener noreferrer"
+                       class="text-light dark:text-dark hover:text-accent transition text-xl social-icon">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://instagram.com/amirhossein.nazem" target="_blank" rel="noopener noreferrer"
+                       class="text-light dark:text-dark hover:text-accent transition text-xl social-icon">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hidden lg:block" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
+                <div class="relative">
+                    <div class="relative">
+                        <div class="code-editor">
+                            <div class="editor-header">
+                                <div class="editor-dots">
+                                    <div class="editor-dot bg-red-500"></div>
+                                    <div class="editor-dot bg-yellow-500"></div>
+                                    <div class="editor-dot bg-green-500"></div>
+                                </div>
+                                <span class="text-sm text-light dark:text-dark ml-4">portfolio.js</span>
+                            </div>
+                            <div class="editor-content">
+                                    <pre><code><span class="code-keyword">const</span> <span class="code-var">amirhossein</span> = {
+  <span class="code-keyword">name</span>: <span class="code-string">'امیرحسین ناظم'</span>,
+  <span class="code-keyword">title</span>: <span class="code-string">'توسعه‌دهنده فول‌استک'</span>,
+  <span class="code-keyword">skills</span>: [
+    <span class="code-string">'React.js'</span>,
+    <span class="code-string">'Next.js'</span>,
+    <span class="code-string">'Node.js'</span>,
+    <span class="code-string">'TypeScript'</span>,
+    <span class="code-string">'Tailwind CSS'</span>
+  ],
+  <span class="code-keyword">experience</span>: <span class="code-function">5</span>+ <span
+                                                class="code-string">' سال'</span>,
+  <span class="code-keyword">projects</span>: <span class="code-function">30</span>+,
+  <span class="code-keyword">location</span>: <span class="code-string">'کاشمر، خراسان رضوی'</span>
+};
+
+<span class="code-keyword">class</span> <span class="code-function">Portfolio</span> {
+  <span class="code-keyword">constructor</span>() {
+    <span class="code-keyword">this</span>.projects = [];
+    <span class="code-keyword">this</span>.skills = [];
+  }
+
+  <span class="code-function">addProject</span>(project) {
+    <span class="code-keyword">this</span>.projects.push(project);
+  }
+}
+
+<span class="code-comment">// بیایید با هم کار کنیم!</span>
+<span class="code-keyword">const</span> <span class="code-var">myPortfolio</span> = <span
+                                                class="code-keyword">new</span> <span
+                                                class="code-function">Portfolio</span>();
+<span class="code-function">contact</span>(amirhossein);</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+        <a href="#about" class="text-light dark:text-dark hover:text-accent transition">
+            <i class="fas fa-chevron-down text-2xl"></i>
+        </a>
+    </div>
+</section>
+
+
+<section class="py-16 relative overflow-hidden">
+
+    <div class="absolute inset-0 bg-primary dark:bg-gray-900 opacity-90 backdrop-blur-md"></div>
+
+
+    <div class="shape-blob one"></div>
+    <div class="shape-blob two"></div>
+    <div class="shape-blob three"></div>
+
+    <div class="container mx-auto px-6 relative z-10">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+
+            <div class="glass-card p-8 rounded-2xl text-center" data-aos="fade-up" data-aos-delay="100">
+                <div class="text-4xl md:text-5xl font-bold mb-3 text-accent counter" data-target="50">0</div>
+                <p class="text-lg text-light dark:text-dark">پروژه تکمیل شده</p>
+                <div class="mt-4 flex justify-center">
+                    <div class="w-12 h-1 gradient-bg rounded-full"></div>
+                </div>
+            </div>
+
+
+            <div class="glass-card p-8 rounded-2xl text-center" data-aos="fade-up" data-aos-delay="200">
+                <div class="text-4xl md:text-5xl font-bold mb-3 text-accent counter" data-target="25">0</div>
+                <p class="text-lg text-light dark:text-dark">مشتری راضی</p>
+                <div class="mt-4 flex justify-center">
+                    <div class="w-12 h-1 gradient-bg rounded-full"></div>
+                </div>
+            </div>
+
+
+            <div class="glass-card p-8 rounded-2xl text-center" data-aos="fade-up" data-aos-delay="300">
+                <div class="text-4xl md:text-5xl font-bold mb-3 text-accent counter" data-target="5">0</div>
+                <p class="text-lg text-light dark:text-dark">سال تجربه</p>
+                <div class="mt-4 flex justify-center">
+                    <div class="w-12 h-1 gradient-bg rounded-full"></div>
+                </div>
+            </div>
+
+
+            <div class="glass-card p-8 rounded-2xl text-center" data-aos="fade-up" data-aos-delay="400">
+                <div class="text-4xl md:text-5xl font-bold mb-3 text-accent counter" data-target="10">0</div>
+                <p class="text-lg text-light dark:text-dark">جوایز کسب شده</p>
+                <div class="mt-4 flex justify-center">
+                    <div class="w-12 h-1 gradient-bg rounded-full"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="about" class="py-24 bg-white dark:bg-gray-900">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-20" data-aos="fade-up">
+            <h2 class="text-3xl md:text-4xl font-bold text-primary dark:text-light mb-4">درباره <span
+                    class="gradient-text">من</span></h2>
+            <div class="w-24 h-1 gradient-bg mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="relative" data-aos="fade-right">
+                <div class="bg-gray-100 dark:bg-gray-800 rounded-2xl overflow-hidden shadow-xl hover-scale">
+                    <img
+                        src="https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?q=80&w=2070&auto=format&fit=crop"
+                        alt="امیرحسین ناظم"
+                        class="w-full h-auto object-cover lazy"
+                        loading="lazy">
+                </div>
+                <div
+                    class="absolute -bottom-6 -right-6 gradient-bg text-light p-6 rounded-xl shadow-lg hidden lg:block hover-scale">
+                    <i class="fas fa-laptop-code text-3xl"></i>
+                </div>
+            </div>
+
+            <div data-aos="fade-left" data-aos-delay="200">
+                <h3 class="text-2xl md:text-3xl font-bold text-primary dark:text-white mb-6">سلام، من امیرحسین هستم</h3>
+                <p class="text-lg text-secondary dark:text-gray-300 mb-6">یک توسعه‌دهنده وب فول‌استک با بیش از ۵ سال
+                    تجربه در طراحی و توسعه اپلیکیشن‌های وب مدرن. عاشق حل مسائل پیچیده و خلق محصولات دیجیتال با کیفیت
+                    هستم.</p>
+
+                <div class="space-y-4 mb-8">
+                    <div class="flex items-start">
+                        <div
+                            class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-accent p-3 rounded-lg mr-4">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <p class="flex-1 text-secondary dark:text-gray-300">تخصص در توسعه فرانت‌اند با React.js و
+                            Next.js</p>
+                    </div>
+                    <div class="flex items-start">
+                        <div
+                            class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-accent p-3 rounded-lg mr-4">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <p class="flex-1 text-secondary dark:text-gray-300">تجربه کار با بک‌اند Node.js و Express.js</p>
+                    </div>
+                    <div class="flex items-start">
+                        <div
+                            class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-accent p-3 rounded-lg mr-4">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <p class="flex-1 text-secondary dark:text-gray-300">تسلط بر طراحی UI/UX با Tailwind CSS و
+                            Material UI</p>
+                    </div>
+                    <div class="flex items-start">
+                        <div
+                            class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-accent p-3 rounded-lg mr-4">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <p class="flex-1 text-secondary dark:text-gray-300">آشنایی با مفاهیم DevOps و CI/CD</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-4">
+                    <a href="#contact"
+                       class="gradient-bg text-light px-6 py-3 rounded-lg font-bold hover:shadow-xl transition-all shadow-lg hover-scale inline-flex items-center">
+                        تماس با من
+                        <i class="fas fa-paper-plane mr-2"></i>
+                    </a>
+                    <a href="#"
+                       class="border-2 border-primary dark:border-light text-primary dark:text-gray-300 px-6 py-3 rounded-lg font-bold hover:bg-primary dark:hover:bg-light hover:text-light dark:hover:text-dark transition-all shadow-lg hover:shadow-xl hover-scale inline-flex items-center">
+                        دانلود رزومه
+                        <i class="fas fa-download mr-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="skills" class="py-24 bg-gray-50 dark:bg-gray-800">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-20" data-aos="fade-up">
+            <h2 class="text-3xl md:text-4xl font-bold text-primary dark:text-light mb-4">مهارت‌های <span
+                    class="gradient-text">من</span></h2>
+            <div class="w-24 h-1 gradient-bg mx-auto rounded-full"></div>
+            <p class="mt-4 max-w-2xl mx-auto text-secondary dark:text-gray-300">تخصص‌ها و تکنولوژی‌هایی که در پروژه‌ها
+                از آنها استفاده می‌کنم</p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+            <div class="skill-card bg-white dark:bg-gray-700 p-6 rounded-xl shadow-lg text-center" data-aos="fade-up"
+                 data-aos-delay="100">
+                <div
+                    class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-primary dark:text-light w-16 h-16 rounded-xl flex items-center justify-center mb-4 mx-auto">
+                    <i class="fab fa-react text-3xl text-accent"></i>
+                </div>
+                <h3 class="text-lg font-bold text-primary dark:text-light mb-2">React.js</h3>
+                <p class="text-sm text-secondary dark:text-gray-300 mb-3">کتابخانه فرانت‌اند</p>
+                <div class="w-full bg-gray-200 dark:bg-gray-600 rounded-full h-2">
+                    <div class="gradient-bg h-2 rounded-full" style="width: 95%"></div>
+                </div>
+            </div>
+
+
+            <div class="skill-card bg-white dark:bg-gray-700 p-6 rounded-xl shadow-lg text-center" data-aos="fade-up"
+                 data-aos-delay="200">
+                <div
+                    class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-primary dark:text-light w-16 h-16 rounded-xl flex items-center justify-center mb-4 mx-auto">
+                    <i class="fab fa-node-js text-3xl text-accent"></i>
+                </div>
+                <h3 class="text-lg font-bold text-primary dark:text-light mb-2">Node.js</h3>
+                <p class="text-sm text-secondary dark:text-gray-300 mb-3">محیط اجرای جاوااسکریپت</p>
+                <div class="w-full bg-gray-200 dark:bg-gray-600 rounded-full h-2">
+                    <div class="gradient-bg h-2 rounded-full" style="width: 85%"></div>
+                </div>
+            </div>
+
+
+            <div class="skill-card bg-white dark:bg-gray-700 p-6 rounded-xl shadow-lg text-center" data-aos="fade-up"
+                 data-aos-delay="300">
+                <div
+                    class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-primary dark:text-light w-16 h-16 rounded-xl flex items-center justify-center mb-4 mx-auto">
+                    <i class="fab fa-js text-3xl text-accent"></i>
+                </div>
+                <h3 class="text-lg font-bold text-primary dark:text-light mb-2">JavaScript</h3>
+                <p class="text-sm text-secondary dark:text-gray-300 mb-3">زبان برنامه‌نویسی</p>
+                <div class="w-full bg-gray-200 dark:bg-gray-600 rounded-full h-2">
+                    <div class="gradient-bg h-2 rounded-full" style="width: 90%"></div>
+                </div>
+            </div>
+
+
+            <div class="skill-card bg-white dark:bg-gray-700 p-6 rounded-xl shadow-lg text-center" data-aos="fade-up"
+                 data-aos-delay="400">
+                <div
+                    class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-primary dark:text-light w-16 h-16 rounded-xl flex items-center justify-center mb-4 mx-auto">
+                    <i class="fab fa-css3-alt text-3xl text-accent"></i>
+                </div>
+                <h3 class="text-lg font-bold text-primary dark:text-light mb-2">CSS/Tailwind</h3>
+                <p class="text-sm text-secondary dark:text-gray-300 mb-3">استایل‌دهی</p>
+                <div class="w-full bg-gray-200 dark:bg-gray-600 rounded-full h-2">
+                    <div class="gradient-bg h-2 rounded-full" style="width: 92%"></div>
+                </div>
+            </div>
+
+
+            <div class="skill-card bg-white dark:bg-gray-700 p-6 rounded-xl shadow-lg text-center" data-aos="fade-up"
+                 data-aos-delay="100">
+                <div
+                    class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-primary dark:text-light w-16 h-16 rounded-xl flex items-center justify-center mb-4 mx-auto">
+                    <i class="fas fa-database text-3xl text-accent"></i>
+                </div>
+                <h3 class="text-lg font-bold text-primary dark:text-light mb-2">MongoDB</h3>
+                <p class="text-sm text-secondary dark:text-gray-300 mb-3">پایگاه داده NoSQL</p>
+                <div class="w-full bg-gray-200 dark:bg-gray-600 rounded-full h-2">
+                    <div class="gradient-bg h-2 rounded-full" style="width: 80%"></div>
+                </div>
+            </div>
+
+
+            <div class="skill-card bg-white dark:bg-gray-700 p-6 rounded-xl shadow-lg text-center" data-aos="fade-up"
+                 data-aos-delay="200">
+                <div
+                    class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-primary dark:text-light w-16 h-16 rounded-xl flex items-center justify-center mb-4 mx-auto">
+                    <i class="fab fa-git-alt text-3xl text-accent"></i>
+                </div>
+                <h3 class="text-lg font-bold text-primary dark:text-light mb-2">Git</h3>
+                <p class="text-sm text-secondary dark:text-gray-300 mb-3">کنترل نسخه</p>
+                <div class="w-full bg-gray-200 dark:bg-gray-600 rounded-full h-2">
+                    <div class="gradient-bg h-2 rounded-full" style="width: 88%"></div>
+                </div>
+            </div>
+
+
+            <div class="skill-card bg-white dark:bg-gray-700 p-6 rounded-xl shadow-lg text-center" data-aos="fade-up"
+                 data-aos-delay="300">
+                <div
+                    class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-primary dark:text-light w-16 h-16 rounded-xl flex items-center justify-center mb-4 mx-auto">
+                    <i class="fas fa-server text-3xl text-accent"></i>
+                </div>
+                <h3 class="text-lg font-bold text-primary dark:text-light mb-2">RESTful APIs</h3>
+                <p class="text-sm text-secondary dark:text-gray-300 mb-3">معماری API</p>
+                <div class="w-full bg-gray-200 dark:bg-gray-600 rounded-full h-2">
+                    <div class="gradient-bg h-2 rounded-full" style="width: 85%"></div>
+                </div>
+            </div>
+
+
+            <div class="skill-card bg-white dark:bg-gray-700 p-6 rounded-xl shadow-lg text-center" data-aos="fade-up"
+                 data-aos-delay="400">
+                <div
+                    class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-primary dark:text-light w-16 h-16 rounded-xl flex items-center justify-center mb-4 mx-auto">
+                    <i class="fab fa-figma text-3xl text-accent"></i>
+                </div>
+                <h3 class="text-lg font-bold text-primary dark:text-light mb-2">UI/UX Design</h3>
+                <p class="text-sm text-secondary dark:text-gray-300 mb-3">طراحی رابط کاربری</p>
+                <div class="w-full bg-gray-200 dark:bg-gray-600 rounded-full h-2">
+                    <div class="gradient-bg h-2 rounded-full" style="width: 75%"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="projects" class="py-24 bg-white dark:bg-gray-900">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-20" data-aos="fade-up">
+            <h2 class="text-3xl md:text-4xl font-bold text-primary dark:text-light mb-4">پروژه‌های <span
+                    class="gradient-text">اخیر</span></h2>
+            <div class="w-24 h-1 gradient-bg mx-auto rounded-full"></div>
+            <p class="mt-4 max-w-2xl mx-auto text-secondary dark:text-gray-300">نمونه‌کارهایی که اخیراً روی آنها کار
+                کرده‌ام</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <div class="project-card bg-gradient-to-br from-primary to-secondary rounded-xl overflow-hidden shadow-lg"
+                 data-aos="fade-up" data-aos-delay="100">
+                <div class="relative flex justify-center items-center flex-col">
+                    <img
+                        src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop"
+                        alt="پنل مدیریت"
+                        class="w-full h-48 object-cover lazy"
+                        loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0  p-6 flex justify-center items-center flex-col ">
+                        <h3 class="text-xl font-bold text-light mb-2 bg-white rounded-xl p-3 flex items-center justify-center ">
+                            پنل مدیریت پیشرفته</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-accent text-primary px-3 py-1 rounded-full text-xs">React</span>
+                            <span class="bg-accent text-primary px-3 py-1 rounded-full text-xs">Node.js</span>
+                            <span class="bg-accent text-primary px-3 py-1 rounded-full text-xs">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <p class="text-light opacity-90 mb-4 dark:text-white ">یک پنل مدیریت کامل با قابلیت‌های پیشرفته
+                        مانند چارت‌های
+                        تحلیلی، مدیریت کاربران و گزارش‌گیری</p>
+                    <div class="flex justify-between">
+                        <button
+                            class="project-detail-btn text-accent font-bold hover:underline inline-flex items-center"
+                            data-project="1">
+                            جزئیات
+                            <i class="fas fa-arrow-left mr-2"></i>
+                        </button>
+                        <a href="#" class="text-light hover:text-accent transition">
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="project-card bg-gradient-to-br from-primary to-secondary rounded-xl overflow-hidden shadow-lg"
+                 data-aos="fade-up" data-aos-delay="200">
+                <div class="relative flex justify-center items-center flex-col  ">
+                    <img
+                        src="https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=2070&auto=format&fit=crop"
+                        alt="فروشگاه آنلاین"
+                        class="w-full h-48 object-cover lazy"
+                        loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0 p-6">
+                        <h3 class="text-xl font-bold text-light mb-2 bg-white rounded-xl p-3 flex items-center justify-center">
+                            فروشگاه اینترنتی</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-accent text-primary px-3 py-1 rounded-full text-xs">Next.js</span>
+                            <span class="bg-accent text-primary px-3 py-1 rounded-full text-xs">Stripe</span>
+                            <span class="bg-accent text-primary px-3 py-1 rounded-full text-xs">Tailwind</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-6 ">
+                    <p class="text-light opacity-90 mb-4 dark:text-white ">فروشگاه آنلاین با سیستم پرداخت یکپارچه، سبد
+                        خرید و پنل مدیریت
+                        محصولات</p>
+                    <div class="flex justify-between">
+                        <button
+                            class="project-detail-btn text-accent font-bold hover:underline inline-flex items-center"
+                            data-project="2">
+                            جزئیات
+                            <i class="fas fa-arrow-left mr-2"></i>
+                        </button>
+                        <a href="#" class="text-light hover:text-accent transition">
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="project-card bg-gradient-to-br from-primary to-secondary rounded-xl overflow-hidden shadow-lg"
+                 data-aos="fade-up" data-aos-delay="300">
+                <div class="relative  flex justify-center items-center flex-col ">
+                    <img
+                        src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=2070&auto=format&fit=crop"
+                        alt="اپلیکیشن موبایل"
+                        class="w-full h-48 object-cover lazy"
+                        loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0  p-6 ">
+                        <h3 class="text-xl font-bold text-light mb-2 bg-white rounded-xl p-3 flex items-center justify-center">
+                            اپلیکیشن موبایل</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-accent text-primary px-3 py-1 rounded-full text-xs">React Native</span>
+                            <span class="bg-accent text-primary px-3 py-1 rounded-full text-xs">Firebase</span>
+                            <span class="bg-accent text-primary px-3 py-1 rounded-full text-xs">Redux</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <p class="text-light opacity-90 mb-4   dark:text-white  ">اپلیکیشن موبایل برای مدیریت پروژه‌های تیمی
+                        با قابلیت همکاری در
+                        لحظه</p>
+                    <div class="flex justify-between">
+                        <button
+                            class="project-detail-btn text-accent font-bold hover:underline inline-flex items-center"
+                            data-project="3">
+                            جزئیات
+                            <i class="fas fa-arrow-left mr-2"></i>
+                        </button>
+                        <a href="#" class="text-light hover:text-accent transition">
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-12" data-aos="fade-up">
+            <a href="#"
+               class="inline-flex items-center gradient-bg text-light px-8 py-4 rounded-xl font-bold hover:shadow-xl transition-all shadow-lg hover-scale">
+                مشاهده همه پروژه‌ها
+                <i class="fas fa-arrow-left mr-2"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+
+<section id="testimonials" class="py-24 bg-gray-50 dark:bg-gray-800">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-20" data-aos="fade-up">
+            <h2 class="text-3xl md:text-4xl font-bold text-primary dark:text-light mb-4">نظرات <span
+                    class="gradient-text">مشتریان</span></h2>
+            <div class="w-24 h-1 gradient-bg mx-auto rounded-full"></div>
+            <p class="mt-4 max-w-2xl mx-auto text-secondary dark:text-gray-300">تجربیات همکاران و مشتریان من</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <div class="bg-white dark:bg-gray-700 p-8 rounded-xl shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                <div class="flex items-center mb-6">
+                    <div class="w-16 h-16 rounded-full overflow-hidden mr-4">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg"
+                             alt="رضا محمدی"
+                             class="w-full h-full object-cover lazy"
+                             loading="lazy">
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-primary dark:text-light">رضا محمدی</h4>
+                        <p class="text-sm text-secondary dark:text-gray-300">مدیر محصول در شرکت فناوران</p>
+                    </div>
+                </div>
+                <p class="text-secondary dark:text-gray-300 mb-6">"امیرحسین یکی از بهترین توسعه‌دهندگان فول‌استکی است که
+                    با آنها کار کرده‌ام. توجه به جزئیات و تعهد او به کیفیت واقعاً قابل تحسین است."</p>
+                <div class="flex text-yellow-400">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+            </div>
+
+
+            <div class="bg-white dark:bg-gray-700 p-8 rounded-xl shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                <div class="flex items-center mb-6">
+                    <div class="w-16 h-16 rounded-full overflow-hidden mr-4">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg"
+                             alt="سارا احمدی"
+                             class="w-full h-full object-cover lazy"
+                             loading="lazy">
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-primary dark:text-light">سارا احمدی</h4>
+                        <p class="text-sm text-secondary dark:text-gray-300">بنیانگذار استارت‌آپ تکنو</p>
+                    </div>
+                </div>
+                <p class="text-secondary dark:text-gray-300 mb-6">"پروژه ما با چالش‌های فنی زیادی روبرو بود، اما
+                    امیرحسین نه تنها همه آنها را حل کرد، بلکه راهکارهای بهتری نیز پیشنهاد داد. بسیار حرفه‌ای عمل
+                    کرد."</p>
+                <div class="flex text-yellow-400">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+            </div>
+
+
+            <div class="bg-white dark:bg-gray-700 p-8 rounded-xl shadow-lg" data-aos="fade-up" data-aos-delay="300">
+                <div class="flex items-center mb-6">
+                    <div class="w-16 h-16 rounded-full overflow-hidden mr-4">
+                        <img src="https://randomuser.me/api/portraits/men/75.jpg"
+                             alt="علی رضایی"
+                             class="w-full h-full object-cover lazy"
+                             loading="lazy">
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-primary dark:text-light">علی رضایی</h4>
+                        <p class="text-sm text-secondary dark:text-gray-300">مدیر فنی در دیجی‌کالا</p>
+                    </div>
+                </div>
+                <p class="text-secondary dark:text-gray-300 mb-6">"سرعت یادگیری و تطبیق پذیری امیرحسین فوق‌العاده است.
+                    او در مدت کوتاهی به یکی از اعضای کلیدی تیم ما تبدیل شد و نقش مهمی در موفقیت پروژه داشت."</p>
+                <div class="flex text-yellow-400">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="experience" class="py-24 bg-white dark:bg-gray-900">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-20" data-aos="fade-up">
+            <h2 class="text-3xl md:text-4xl font-bold text-primary dark:text-light mb-4">سوابق <span
+                    class="gradient-text">کاری</span></h2>
+            <div class="w-24 h-1 gradient-bg mx-auto rounded-full"></div>
+            <p class="mt-4 max-w-2xl mx-auto text-secondary dark:text-gray-300">تجربیات حرفه‌ای و مسیر شغلی من</p>
+        </div>
+
+        <div class="max-w-3xl mx-auto">
+
+            <div class="relative pl-8 pb-8 timeline-item" data-aos="fade-right">
+                <div
+                    class="absolute left-0 top-0 w-4 h-4 gradient-bg rounded-full border-4 border-primary dark:border-light"></div>
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow-lg hover-scale">
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4">
+                        <h3 class="text-xl font-bold text-primary dark:text-light">توسعه‌دهنده ارشد فرانت‌اند</h3>
+                        <span class="text-accent font-bold">۱۴۰۰ - تاکنون</span>
+                    </div>
+                    <h4 class="text-lg text-secondary dark:text-gray-300 mb-4">شرکت فناوران نوین، تهران</h4>
+                    <p class="text-secondary dark:text-gray-300">رهبری تیم توسعه فرانت‌اند در طراحی و پیاده‌سازی پنل
+                        مدیریت پیشرفته با React.js و TypeScript. بهینه‌سازی عملکرد و تجربه کاربری اپلیکیشن‌های تحت
+                        وب.</p>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span
+                            class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-primary dark:text-light px-3 py-1 rounded-full text-xs">React</span>
+                        <span
+                            class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-primary dark:text-light px-3 py-1 rounded-full text-xs">TypeScript</span>
+                        <span
+                            class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-primary dark:text-light px-3 py-1 rounded-full text-xs">Redux</span>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="relative pl-8 pb-8 timeline-item" data-aos="fade-right" data-aos-delay="100">
+                <div
+                    class="absolute left-0 top-0 w-4 h-4 gradient-bg rounded-full border-4 border-primary dark:border-light"></div>
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow-lg hover-scale">
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4">
+                        <h3 class="text-xl font-bold text-primary dark:text-light">توسعه‌دهنده فول‌استک</h3>
+                        <span class="text-accent font-bold">۱۳۹۸ - ۱۴۰۰</span>
+                    </div>
+                    <h4 class="text-lg text-secondary dark:text-gray-300 mb-4">استارت‌آپ تکنولوژی، تهران</h4>
+                    <p class="text-secondary dark:text-gray-300">توسعه و نگهداری پلتفرم تجارت الکترونیک با استفاده از
+                        React.js برای فرانت‌اند و Node.js برای بک‌اند. پیاده‌سازی سیستم پرداخت و مدیریت سفارشات.</p>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span
+                            class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-primary dark:text-light px-3 py-1 rounded-full text-xs">React</span>
+                        <span
+                            class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-primary dark:text-light px-3 py-1 rounded-full text-xs">Node.js</span>
+                        <span
+                            class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-primary dark:text-light px-3 py-1 rounded-full text-xs">MongoDB</span>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="relative pl-8 pb-8 timeline-item" data-aos="fade-right" data-aos-delay="200">
+                <div
+                    class="absolute left-0 top-0 w-4 h-4 gradient-bg rounded-full border-4 border-primary dark:border-light"></div>
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow-lg hover-scale">
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4">
+                        <h3 class="text-xl font-bold text-primary dark:text-light">توسعه‌دهنده وب</h3>
+                        <span class="text-accent font-bold">۱۳۹۶ - ۱۳۹۸</span>
+                    </div>
+                    <h4 class="text-lg text-secondary dark:text-gray-300 mb-4">شرکت طراحی وب، اصفهان</h4>
+                    <p class="text-secondary dark:text-gray-300">طراحی و توسعه وبسایت‌های شرکتی و شخصی با استفاده از
+                        HTML, CSS, JavaScript و PHP. همکاری در پروژه‌های تیمی و یادگیری فریم‌ورک‌های مدرن.</p>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span
+                            class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-primary dark:text-light px-3 py-1 rounded-full text-xs">HTML/CSS</span>
+                        <span
+                            class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-primary dark:text-light px-3 py-1 rounded-full text-xs">JavaScript</span>
+                        <span
+                            class="bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-primary dark:text-light px-3 py-1 rounded-full text-xs">PHP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="py-24 bg-gray-50 dark:bg-gray-800">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-20" data-aos="fade-up">
+            <h2 class="text-3xl md:text-4xl font-bold text-primary dark:text-light mb-4">آخرین <span
+                    class="gradient-text">مقالات</span></h2>
+            <div class="w-24 h-1 gradient-bg mx-auto rounded-full"></div>
+            <p class="mt-4 max-w-2xl mx-auto text-secondary dark:text-gray-300">مطالب آموزشی و تجربیات من در توسعه
+                نرم‌افزار</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <div class="bg-white dark:bg-gray-700 rounded-xl overflow-hidden shadow-lg hover-scale" data-aos="fade-up"
+                 data-aos-delay="100">
+                <div class="relative">
+                    <img
+                        src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2070&auto=format&fit=crop"
+                        alt="بهینه‌سازی عملکرد React"
+                        class="w-full h-48 object-cover lazy"
+                        loading="lazy">
+                    <div class="absolute top-4 right-4">
+                        <span class="bg-accent text-primary px-3 py-1 rounded-full text-xs">React</span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center text-sm text-secondary dark:text-gray-300 mb-3">
+                        <i class="far fa-calendar-alt ml-2"></i>
+                        <span>۲۰ خرداد ۱۴۰۲</span>
+                        <span class="mx-2">•</span>
+                        <i class="far fa-clock ml-2"></i>
+                        <span>۵ دقیقه مطالعه</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary dark:text-light mb-3">۱۰ تکنیک برای بهینه‌سازی عملکرد
+                        React</h3>
+                    <p class="text-secondary dark:text-gray-300 mb-4">در این مقاله به بررسی روش‌های پیشرفته برای بهبود
+                        عملکرد اپلیکیشن‌های React می‌پردازیم.</p>
+                    <a href="#" class="text-accent font-bold hover:underline inline-flex items-center">
+                        مطالعه مقاله
+                        <i class="fas fa-arrow-left mr-2"></i>
+                    </a>
+                </div>
+            </div>
+
+
+            <div class="bg-white dark:bg-gray-700 rounded-xl overflow-hidden shadow-lg hover-scale" data-aos="fade-up"
+                 data-aos-delay="200">
+                <div class="relative">
+                    <img
+                        src="https://images.unsplash.com/photo-1627398242454-45a1465c2479?q=80&w=2070&auto=format&fit=crop"
+                        alt="معماری میکروسرویس"
+                        class="w-full h-48 object-cover lazy"
+                        loading="lazy">
+                    <div class="absolute top-4 right-4">
+                        <span class="bg-accent text-primary px-3 py-1 rounded-full text-xs">Backend</span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center text-sm text-secondary dark:text-gray-300 mb-3">
+                        <i class="far fa-calendar-alt ml-2"></i>
+                        <span>۵ اردیبهشت ۱۴۰۲</span>
+                        <span class="mx-2">•</span>
+                        <i class="far fa-clock ml-2"></i>
+                        <span>۸ دقیقه مطالعه</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary dark:text-light mb-3">معماری میکروسرویس: مزایا و
+                        چالش‌ها</h3>
+                    <p class="text-secondary dark:text-gray-300 mb-4">بررسی جامع معماری میکروسرویس‌ها و زمان مناسب برای
+                        استفاده از این معماری.</p>
+                    <a href="#" class="text-accent font-bold hover:underline inline-flex items-center">
+                        مطالعه مقاله
+                        <i class="fas fa-arrow-left mr-2"></i>
+                    </a>
+                </div>
+            </div>
+
+
+            <div class="bg-white dark:bg-gray-700 rounded-xl overflow-hidden shadow-lg hover-scale" data-aos="fade-up"
+                 data-aos-delay="300">
+                <div class="relative">
+                    <img
+                        src="https://images.unsplash.com/photo-1547658719-da2b51169166?q=80&w=1964&auto=format&fit=crop"
+                        alt="TypeScript پیشرفته"
+                        class="w-full h-48 object-cover lazy"
+                        loading="lazy">
+                    <div class="absolute top-4 right-4">
+                        <span class="bg-accent text-primary px-3 py-1 rounded-full text-xs">TypeScript</span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center text-sm text-secondary dark:text-gray-300 mb-3">
+                        <i class="far fa-calendar-alt ml-2"></i>
+                        <span>۱۲ فروردین ۱۴۰۲</span>
+                        <span class="mx-2">•</span>
+                        <i class="far fa-clock ml-2"></i>
+                        <span>۶ دقیقه مطالعه</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary dark:text-light mb-3">راهنمای پیشرفته TypeScript برای
+                        توسعه‌دهندگان</h3>
+                    <p class="text-secondary dark:text-gray-300 mb-4">آشنایی با مفاهیم پیشرفته TypeScript برای توسعه
+                        اپلیکیشن‌های مقیاس‌پذیر.</p>
+                    <a href="#" class="text-accent font-bold hover:underline inline-flex items-center">
+                        مطالعه مقاله
+                        <i class="fas fa-arrow-left mr-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-12" data-aos="fade-up">
+            <a href="#"
+               class="inline-flex items-center gradient-bg text-light px-8 py-4 rounded-xl font-bold hover:shadow-xl transition-all shadow-lg hover-scale">
+                مشاهده همه مقالات
+                <i class="fas fa-arrow-left mr-2"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+
+<section id="contact" class="py-24 bg-primary dark:bg-gray-900 text-light dark:text-dark">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-20" data-aos="fade-up">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">تماس با <span class="gradient-text">من</span></h2>
+            <div class="w-24 h-1 gradient-bg mx-auto rounded-full"></div>
+            <p class="mt-4 max-w-2xl mx-auto opacity-90  dark:text-white ">برای همکاری یا دریافت مشاوره رایگان با من در
+                ارتباط باشید</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12  dark:text-white">
+            <div class="bg-secondary dark:bg-gray-800 rounded-2xl p-8 shadow-2xl hover-scale" data-aos="fade-right">
+                <h3 class="text-2xl font-bold mb-6">ارسال پیام</h3>
+                <form id="contact-form">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label for="name" class="block mb-2 font-medium">نام کامل</label>
+                            <input type="text" id="name"
+                                   class="w-full px-4 py-3 bg-primary dark:bg-gray-700 border border-gray-700 dark:border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent"
+                                   required>
+                        </div>
+                        <div>
+                            <label for="email" class="block mb-2 font-medium">ایمیل</label>
+                            <input type="email" id="email"
+                                   class="w-full px-4 py-3 bg-primary dark:bg-gray-700 border border-gray-700 dark:border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent"
+                                   required>
+                        </div>
+                    </div>
+                    <div class="mb-6">
+                        <label for="subject" class="block mb-2 font-medium">موضوع</label>
+                        <input type="text" id="subject"
+                               class="w-full px-4 py-3 bg-primary dark:bg-gray-700 border border-gray-700 dark:border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent"
+                               required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="message" class="block mb-2 font-medium">پیام شما</label>
+                        <textarea id="message" rows="5"
+                                  class="w-full px-4 py-3 bg-primary dark:bg-gray-700 border border-gray-700 dark:border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent"
+                                  required></textarea>
+                    </div>
+                    <button type="submit"
+                            class="w-full gradient-bg text-light px-6 py-4 rounded-xl font-bold hover:shadow-xl transition-all shadow-lg hover-scale">
+                        ارسال پیام
+                        <i class="fas fa-paper-plane mr-2"></i>
+                    </button>
+                </form>
+            </div>
+
+            <div data-aos="fade-left" data-aos-delay="200">
+                <h3 class="text-2xl font-bold mb-6">اطلاعات تماس</h3>
+
+                <div class="space-y-6">
+                    <div class="flex items-start gap-6">
+                        <div class="gradient-bg text-light p-3 rounded-lg mr-4">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg mb-1">آدرس</h4>
+                            <p class="opacity-90">کاشمر، خیابان دادگستری، پلاک 11</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-6">
+                        <div class="gradient-bg text-light p-3 rounded-lg mr-4">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg mb-1">تلفن</h4>
+                            <p class="opacity-90">0996-036-3664</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-6">
+                        <div class="gradient-bg text-light p-3 rounded-lg mr-4">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg mb-1">ایمیل</h4>
+                            <p class="opacity-90">amirnazem@example.com</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-6">
+                        <div class="gradient-bg text-light p-3 rounded-lg mr-4">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg mb-1">ساعات کاری</h4>
+                            <p class="opacity-90">شنبه تا چهارشنبه: ۹ صبح تا ۵ بعدازظهر</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12">
+                    <h4 class="font-bold text-lg mb-4">من را در شبکه‌های اجتماعی دنبال کنید</h4>
+                    <div class="flex space-x-4 space-x-reverse">
+                        <a href="https://github.com/amirhossein-nazem" target="_blank" rel="noopener noreferrer"
+                           class="bg-secondary dark:bg-gray-700 text-light dark:text-dark w-12 h-12 rounded-full flex items-center justify-center hover:bg-accent hover:text-primary transition social-icon">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/amirhossein-nazem" target="_blank" rel="noopener noreferrer"
+                           class="bg-secondary dark:bg-gray-700 text-light dark:text-dark w-12 h-12 rounded-full flex items-center justify-center hover:bg-accent hover:text-primary transition social-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://twitter.com/amirhossein_nazem" target="_blank" rel="noopener noreferrer"
+                           class="bg-secondary dark:bg-gray-700 text-light dark:text-dark w-12 h-12 rounded-full flex items-center justify-center hover:bg-accent hover:text-primary transition social-icon">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://instagram.com/amirhossein.nazem" target="_blank" rel="noopener noreferrer"
+                           class="bg-secondary dark:bg-gray-700 text-light dark:text-dark w-12 h-12 rounded-full flex items-center justify-center hover:bg-accent hover:text-primary transition social-icon">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<div class="h-96 w-full">
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.965246097599!2d51.38991431527074!3d35.71544498018768!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzXCsDQyJzU1LjYiTiA1McKwMjMnMzEuNiJF!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus"
+        width="100%"
+        height="100%"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        class="lazy"></iframe>
+</div>
+
+
+<footer class="bg-secondary dark:bg-gray-900 text-light dark:text-dark py-12">
+    <div class="container mx-auto px-6">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-3 space-x-reverse mb-6 md:mb-0">
+                <div class="w-10 h-10 gradient-bg rounded-lg flex items-center justify-center hover-scale">
+                    <i class="fas fa-code text-light"></i>
+                </div>
+                <span class="text-xl font-bold gradient-text">امیرحسین ناظم</span>
+            </div>
+
+            <div class="flex space-x-6 space-x-reverse dark:text-white">
+                <a href="#home" class="opacity-90 hover:text-accent transition hover:font-bold">خانه</a>
+                <a href="#about" class="opacity-90 hover:text-accent transition hover:font-bold">درباره من</a>
+                <a href="#skills" class="opacity-90 hover:text-accent transition hover:font-bold">مهارت‌ها</a>
+                <a href="#projects" class="opacity-90 hover:text-accent transition hover:font-bold">پروژه‌ها</a>
+                <a href="#contact" class="opacity-90 hover:text-accent transition hover:font-bold">تماس</a>
+            </div>
+        </div>
+
+        <div class="border-t border-gray-700 mt-8 pt-8 text-center opacity-90 flex items-center justify-center gap-2 ">
+            <p>طراحی و توسعه </p>
+            <p class="gradient-text font-bold">امیر حسین ناظم</p>
+        </div>
+    </div>
+</footer>
+
+
+<a href="#home"
+   class="fixed bottom-8 left-8 gradient-bg text-light w-12 h-12 rounded-full flex items-center justify-center shadow-xl hover:shadow-2xl transition transform hover:scale-110 opacity-0 invisible"
+   id="back-to-top">
+    <i class="fas fa-arrow-up"></i>
+</a>
+
+
+<div id="project-modal"
+     class="modal fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-50 opacity-0 invisible transition-all duration-300">
+    <div class="bg-white dark:bg-gray-800 rounded-2xl max-w-2xl w-full mx-4 max-h-[90vh] overflow-y-auto">
+        <div class="p-6">
+            <div class="flex justify-between items-center mb-6">
+                <h3 id="modal-title" class="text-2xl font-bold text-primary dark:text-light"></h3>
+                <button id="close-modal" class="text-gray-500 hover:text-gray-700 dark:hover:text-gray-300">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+            </div>
+
+            <div class="mb-6">
+                <img id="modal-image" src="" alt="" class="w-full h-64 object-cover rounded-xl lazy" loading="lazy">
+            </div>
+
+            <div class="flex flex-wrap gap-2 mb-6" id="modal-tags"></div>
+
+            <p id="modal-description" class="text-secondary dark:text-gray-300 mb-6"></p>
+
+            <div class="mb-6">
+                <h4 class="font-bold text-lg text-primary dark:text-light mb-3">ویژگی‌های کلیدی</h4>
+                <ul id="modal-features" class="list-disc list-inside space-y-2 text-secondary dark:text-gray-300"></ul>
+            </div>
+
+            <div class="flex justify-between">
+                <a id="modal-live-link" href="#" target="_blank"
+                   class="gradient-bg text-light px-6 py-3 rounded-lg font-bold hover:shadow-xl transition-all shadow-lg hover-scale inline-flex items-center">
+                    مشاهده پروژه
+                    <i class="fas fa-external-link-alt mr-2"></i>
+                </a>
+                <a id="modal-code-link" href="#" target="_blank"
+                   class="border-2 border-primary dark:border-light text-primary dark:text-light px-6 py-3 rounded-lg font-bold hover:bg-primary dark:hover:bg-light hover:text-light dark:hover:text-dark transition-all shadow-lg hover:shadow-xl hover-scale inline-flex items-center">
+                    مشاهده کد
+                    <i class="fab fa-github mr-2"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+    // Initialize AOS animation library
+    AOS.init({
+        duration: 800,
+        once: true,
+        easing: 'ease-in-out'
+    });
+
+
+    document.getElementById('mobile-menu-button').addEventListener('click', function () {
+        document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+
+
+    window.addEventListener('scroll', function () {
+        const backToTopButton = document.getElementById('back-to-top');
+        if (window.pageYOffset > 300) {
+            backToTopButton.classList.remove('opacity-0', 'invisible');
+            backToTopButton.classList.add('opacity-100', 'visible');
+        } else {
+            backToTopButton.classList.remove('opacity-100', 'visible');
+            backToTopButton.classList.add('opacity-0', 'invisible');
+        }
+    });
+
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+
+            const targetId = this.getAttribute('href');
+            const targetElement = document.querySelector(targetId);
+
+            if (targetElement) {
+                targetElement.scrollIntoView({
+                    behavior: 'smooth'
+                });
+
+
+                const section = targetId.substring(1);
+                updateActiveNav(section);
+
+
+                if (!document.getElementById('mobile-menu').classList.contains('hidden')) {
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+            }
+        });
+    });
+
+
+    function updateActiveNav(section) {
+
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.classList.remove('active-nav');
+            if (link.getAttribute('data-section') === section) {
+                link.classList.add('active-nav');
+            }
+        });
+
+
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.classList.remove('active-nav');
+            if (link.getAttribute('data-section') === section) {
+                link.classList.add('active-nav');
+            }
+        });
+    }
+
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                // Lazy load images
+                if (entry.target.classList.contains('lazy')) {
+                    entry.target.src = entry.target.dataset.src || entry.target.src;
+                    entry.target.classList.add('loaded');
+                }
+
+
+                const id = entry.target.getAttribute('id');
+                if (id) {
+                    updateActiveNav(id);
+                }
+            }
+        });
+    }, {threshold: 0.1});
+
+
+    document.querySelectorAll('section, .lazy').forEach(element => {
+        observer.observe(element);
+    });
+
+
+    const themeToggle = document.getElementById('theme-toggle');
+    const prefersDarkScheme = window.matchMedia('(prefers-color-scheme: dark)');
+    const currentTheme = localStorage.getItem('theme');
+
+    if (currentTheme === 'dark' || (!currentTheme && prefersDarkScheme.matches)) {
+        document.documentElement.classList.add('dark');
+    }
+
+    themeToggle.addEventListener('click', function () {
+        const isDark = document.documentElement.classList.toggle('dark');
+        localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    });
+
+
+    const projects = {
+        1: {
+            title: 'پنل مدیریت پیشرفته',
+            image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop',
+            tags: ['React', 'TypeScript', 'Node.js', 'MongoDB', 'Redux'],
+            description: 'یک پنل مدیریت کامل با قابلیت‌های پیشرفته برای مدیریت کاربران، محتوا و گزارش‌گیری. این پروژه با آخرین تکنولوژی‌های فرانت‌اند و بک‌اند توسعه داده شده است.',
+            features: [
+                'داشبورد تحلیلی با چارت‌های تعاملی',
+                'مدیریت کاربران با سطوح دسترسی مختلف',
+                'سیستم گزارش‌گیری پیشرفته',
+                'بهینه‌سازی شده برای عملکرد بالا',
+                'رابط کاربری مدرن و واکنش‌گرا'
+            ],
+            liveLink: '#',
+            codeLink: '#'
+        },
+        2: {
+            title: 'فروشگاه اینترنتی',
+            image: 'https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=2070&auto=format&fit=crop',
+            tags: ['Next.js', 'Stripe', 'Tailwind CSS', 'Node.js'],
+            description: 'یک فروشگاه اینترنتی کامل با سیستم پرداخت یکپارچه، مدیریت محصولات و سبد خرید. این پروژه با تمرکز بر تجربه کاربری و عملکرد بالا توسعه داده شده است.',
+            features: [
+                'سیستم پرداخت یکپارچه با Stripe',
+                'مدیریت محصولات و دسته‌بندی‌ها',
+                'سبد خرید و علاقه‌مندی‌ها',
+                'جستجوی پیشرفته محصولات',
+                'بهینه‌سازی شده برای SEO'
+            ],
+            liveLink: '#',
+            codeLink: '#'
+        },
+        3: {
+            title: 'اپلیکیشن موبایل',
+            image: 'https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=2070&auto=format&fit=crop',
+            tags: ['React Native', 'Firebase', 'Redux'],
+            description: 'یک اپلیکیشن موبایل برای مدیریت پروژه‌های تیمی با قابلیت همکاری در لحظه. این اپلیکیشن برای پلتفرم‌های iOS و Android توسعه داده شده است.',
+            features: [
+                'مدیریت پروژه‌ها و تسک‌ها',
+                'همکاری تیمی در لحظه',
+                'اعلان‌های زمان‌بندی شده',
+                'همگام‌سازی با سرور در لحظه',
+                'رابط کاربری سازگار با هر دو پلتفرم'
+            ],
+            liveLink: '#',
+            codeLink: '#'
+        }
+    };
+
+    document.querySelectorAll('.project-detail-btn').forEach(btn => {
+        btn.addEventListener('click', function () {
+            const projectId = this.getAttribute('data-project');
+            const project = projects[projectId];
+
+            if (project) {
+                document.getElementById('modal-title').textContent = project.title;
+                document.getElementById('modal-image').src = project.image;
+                document.getElementById('modal-image').alt = project.title;
+                document.getElementById('modal-description').textContent = project.description;
+
+                const tagsContainer = document.getElementById('modal-tags');
+                tagsContainer.innerHTML = '';
+                project.tags.forEach(tag => {
+                    const tagElement = document.createElement('span');
+                    tagElement.className = 'bg-primary bg-opacity-10 dark:bg-light dark:bg-opacity-20 text-primary dark:text-light px-3 py-1 rounded-full text-xs';
+                    tagElement.textContent = tag;
+                    tagsContainer.appendChild(tagElement);
+                });
+
+                const featuresContainer = document.getElementById('modal-features');
+                featuresContainer.innerHTML = '';
+                project.features.forEach(feature => {
+                    const featureElement = document.createElement('li');
+                    featureElement.textContent = feature;
+                    featuresContainer.appendChild(featureElement);
+                });
+
+                document.getElementById('modal-live-link').href = project.liveLink;
+                document.getElementById('modal-code-link').href = project.codeLink;
+
+                const modal = document.getElementById('project-modal');
+                modal.classList.remove('opacity-0', 'invisible');
+                modal.classList.add('opacity-100', 'visible');
+            }
+        });
+    });
+
+    document.getElementById('close-modal').addEventListener('click', function () {
+        const modal = document.getElementById('project-modal');
+        modal.classList.remove('opacity-100', 'visible');
+        modal.classList.add('opacity-0', 'invisible');
+    });
+
+    // Counter animation for stats
+    const counters = document.querySelectorAll('.counter');
+    const speed = 200;
+
+    function animateCounters() {
+        counters.forEach(counter => {
+            const target = +counter.getAttribute('data-target');
+            const count = +counter.innerText;
+            const increment = target / speed;
+
+            if (count < target) {
+                counter.innerText = Math.ceil(count + increment);
+                setTimeout(animateCounters, 1);
+            } else {
+                counter.innerText = target + '+';
+            }
+        });
+    }
+
+
+    const statsSection = document.querySelector('section.bg-accent');
+    const statsObserver = new IntersectionObserver((entries) => {
+        if (entries[0].isIntersecting) {
+            animateCounters();
+            statsObserver.unobserve(statsSection);
+        }
+    });
+
+    if (statsSection) {
+        statsObserver.observe(statsSection);
+    }
+
+
+    document.getElementById('contact-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+
+
+        alert('پیام شما با موفقیت ارسال شد! به زودی با شما تماس خواهم گرفت.');
+        this.reset();
+    });
+
+
+    function animateCounters() {
+        const counters = document.querySelectorAll('.counter');
+        const speed = 200;
+        let animated = false;
+
+        function runCounters() {
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+                const increment = target / speed;
+
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + increment);
+                    setTimeout(runCounters, 1);
+                } else {
+                    counter.innerText = target + '+';
+                }
+            });
+        }
+
+
+        const statsSection = document.querySelector('.glass-card');
+        const observer = new IntersectionObserver((entries) => {
+            if (entries[0].isIntersecting && !animated) {
+                animated = true;
+                runCounters();
+            }
+        }, {threshold: 0.5});
+
+        if (statsSection) {
+            observer.observe(statsSection);
+        }
+    }
+
+
+    window.addEventListener('load', animateCounters);
+</script>
+</body>
+</html>
